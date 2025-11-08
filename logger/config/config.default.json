@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "logDirectory": "./logs",
+  "sessionDirectory": "./logs/sessions",
+  "metadataDirectory": "./logs/metadata",
+  "enableMetadata": true,
+  "autoStart": false,
+  "maxSessionFiles": 100,
+  "timestampFormat": "yyyyMMdd_HHmmss"
+}

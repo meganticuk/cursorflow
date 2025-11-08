@@ -1,0 +1,30 @@
+# Log files - never commit session data
+logs/*.txt
+logs/*.log
+logs/sessions/*.txt
+logs/sessions/*.log
+logs/metadata/*.json
+*.log
+
+# Keep directory structure
+!logs/sessions/.gitkeep
+!logs/metadata/.gitkeep
+
+# Config overrides - contains user-specific paths
+config/config.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
